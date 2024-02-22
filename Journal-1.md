@@ -1,2 +1,3 @@
 This map is a quake deathmatch map for 2-4 people, I wanted to make a map with two ends with denser cover and a central area with open sight-lines but with a openings to allow for quicker traversal through the map.
-Check out the [map](https://github.com/BearShorts11/SiloQuakeMap/wiki/2D-Map-view)
+Check out the [map!](https://github.com/BearShorts11/SiloQuakeMap/wiki/2D-Map-view)
+The theme is still being thought of but I am doing either a sewer or underground missile silo themed map.
