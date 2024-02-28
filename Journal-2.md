@@ -1,0 +1,9 @@
+## 2D Map Concept
+***
+MAJOR OVERHAUL, I had an idea for a map based on my experiences with shooters but once I was able to play a few quake deathmatch maps for myself, it completely changed my view on what should be included and what to layout.  
+Originally, my map was two main buildings with a building between them, acting as a hall. This map also had "roof-top" access, where the transitioning building had a higher roof, this idea would've worked for a small skirmish map but not for Quake. Quake as a game is a lot faster paced than anticipated when I played multiplayer and that completely changed what I had in mind. Take a look at my first map then my second, I kept the area between the strips but made it more "arena"-like with a few outcroppings for weapons and transit.  
+[Link to map 2D views](https://docs.google.com/document/d/1sOIY2baLSuW3DSdXr7OkzQHMUJeoyxZbulKaugRzd7c/edit?usp=sharing)  
+## Grey-Boxing  
+***
+I actually came up with my map mostly on the fly, which is a major mistake that nobody should do. Since the layout was on the fly, I had many iterations and testing to do which really ate at my time, metrics were off, many leaks, halls looked absolutely huge when playing, and because of that I believe my map might even still be too big. So, note to self and everyone who reads this, DRAW YOUR 2D TOP VIEW WITH METRIC NOTES, you have no idea how much stress will be alleviated when you do and have a reference.  
+Onto the the actual Grey boxing, after I had a firm grasp on an idea I spent most of my time sizing down halls and making the map more to-scale. I added a few side rooms for exploration sake and aimed for two arenas for players to duke it out in, per someone's observation, the map might too big right now so after some playtests I'll either shorten halls or shrink the square area by about half.
