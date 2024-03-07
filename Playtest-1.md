@@ -17,5 +17,15 @@ I tackled this by opening up the window and adding small platforms to get up the
 
 You gotta love feedback, two of the three didn't like or felt weirded out by the square skirmish area, to make it clearer I decided to color the boxes like boxes, a brown, and made the theme reinforced with grates on the ceiling and floor. I also made the floor dip and moved around the top floor so those on the lower level, even if their enemy is against the wall, will have their waist-up in view.
 
-As for the rocket? Gone, it's a grenade launcher now since the RPG was way too strong. I also decreased the rockets map wide, there are three pick-ups but they are distant, forcing the player to get them. To combat camping a spawn with a OP weapon, I moved weapon spawns around and moved spawns into junctions where traffic/fighting is less focused. 
+As for the rocket? Gone, it's a grenade launcher now since the RPG was way too strong. I also decreased the rockets map wide, there are three pick-ups but they are distant, forcing the player to get them. To combat camping a spawn with a OP weapon, I moved weapon spawns around and moved spawns into junctions where traffic/fighting is less focused.
+
+***
+## Screenshots of changes
+
+<img src="https://github.com/BearShorts11/SewerQuakeMap/assets/125936085/8a6dc3a0-b9b6-48da-83c3-85540318ab6e" height="250"/>
+
+Added pillars, got rid of 1st floor boxes, added floor/ceiling grates.
+
+
+
 
