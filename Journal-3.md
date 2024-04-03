@@ -1,1 +1,0 @@
-TO-DO: Add final journal about map finish. With pictures.
