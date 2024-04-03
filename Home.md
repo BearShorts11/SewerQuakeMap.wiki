@@ -7,4 +7,4 @@ Here you'll find my journal entries on creating the map and other information re
 ## Process Journal
 * [Entry One](https://github.com/BearShorts11/SiloQuakeMap/wiki/Journal-1)  
 * [Entry Two](https://github.com/BearShorts11/SewerQuakeMap/wiki/Journal-2)
-* [Entry three](https://github.com/BearShorts11/SewerQuakeMap/wiki/Journal-3)
+* [Entry three - WIP](https://github.com/BearShorts11/SewerQuakeMap/wiki/Journal-3)
