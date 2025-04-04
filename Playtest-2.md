@@ -7,6 +7,8 @@ Forgot to document my second playtest, however I did implement changes to my map
 * Added lighting and textures.
 
 Below you'll see some results from my playtest questionnaire
+
+
 <img src="https://github.com/BearShorts11/SewerQuakeMap/assets/125936085/b41cf650-2f9f-4e28-af77-df25fc40c236" height="300">
   
   Responses 5-7 are the ones from my third playtest. So, I've fixed the height advantage, the rockets are gone so people aren't dying too fast, I moved spawns around so there isn't as much spawn kills, and I scrapped the jump boxes with simple elevators with a middle platform for jumping from side-to-side. HOWEVER, these tweaks made the room an area that players would _pass through_, in other words, players only went to this room for the armor on the middle platform and for the grenade launcher.   
